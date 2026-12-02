@@ -1,0 +1,42 @@
+1. Classification Results
+Model: Logistic Regression
+Target: cardio
+Metric	Result
+Accuracy	0.7275 (72.75%)
+Precision	0.7562 (75.62%)
+Recall	0.6628 (66.28%)
+F1-score	0.7064 (70.64%)
+
+Confusion Matrix:
+	Predicted 0	Predicted 1
+Actual 0	5483 (TN)	1451 (FP)
+Actual 1	2289 (FN)	4500 (TP)
+
+2. Regression Results
+Model: Linear Regression
+Target: weight
+Metric	Result
+MSE	163.6232
+RMSE	12.7915 kg
+R² Score	0.2012 (20.12%)
+
+Interpretation:
+- RMSE = 12.79 kg يعني متوسط حجم خطأ التنبؤ حوالي 12.79 كجم.
+- R² = 0.2012 يعني النموذج بيفسر حوالي 20.12% من التغير في الوزن.
+3. Clustering Results
+Model: K-Means
+Metric	Result
+Optimal K	2
+Best Silhouette Score	0.2271
+Cluster 0 Size	44,479
+Cluster 1 Size	24,136
+
+Cluster Analysis:
+Feature	Cluster 0	Cluster 1
+Average Age (days)	19,019.34	20,285.58
+Average Height (cm)	164.80	163.70
+Average Weight (kg)	70.09	81.54
+Average Systolic BP	117.65	143.31
+Average Diastolic BP	76.68	89.83
+Average Cholesterol	1.232	1.609
+
